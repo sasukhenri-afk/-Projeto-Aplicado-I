@@ -5,6 +5,7 @@ Projeto Aplicado I — Banco de Dados — Universidade Presbiteriana Mackenzie.
 Integrantes: Júlia Gonzaga Heringer, Pedro Henrique Dornelas Pereira, Raphael Miranda da Silva e Danielle Carotta.
 
 O projeto caracteriza demanda de passageiros, oferta de trens e contexto de infraestrutura. A comparação de fins de semana apoia a investigação de períodos de menor movimentação. Os dados não determinam horários de manutenção nem comprovam efeitos de intervenções.
+Link para apresentação do projeto: https://www.youtube.com/watch?v=Np7XohBgULA
 
 ## Análise oficial
 
